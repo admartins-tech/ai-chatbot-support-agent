@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+config.yaml
+backend/config.yaml
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# FAISS / vector indexes
+faiss_index/
+*.faiss
+*.pkl
+
+# Streamlit
+.streamlit/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+
+# Streamlit chat local
+.chat_history/
+frontend/.chat_history/

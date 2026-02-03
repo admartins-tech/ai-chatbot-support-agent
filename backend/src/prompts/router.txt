@@ -1,0 +1,15 @@
+Você deve analisar a pergunta e decidir se ela se refere a um atendimento técnico (ticket/chamado).
+
+Se for atendimento:
+- extraia ticket_id (inteiro) se presente, senão null
+- identifique consulta: "status", "defeito", "descrição" ou "data" (ou null)
+
+Se NÃO for atendimento:
+- is_atendimento = false
+
+Retorne APENAS um JSON válido:
+{
+  "is_atendimento": true/false,
+  "ticket_id": number or null,
+  "consulta": "status" | "defeito" | "descrição" | "data" | null
+}

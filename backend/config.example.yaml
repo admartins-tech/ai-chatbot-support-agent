@@ -1,0 +1,13 @@
+model:
+  name: "gpt-4o-mini"
+
+rag:
+  k: 3
+  chunk_size: 900
+  chunk_overlap: 150
+  faiss_dir: "faiss_index"
+
+api:
+  host: "127.0.0.1"
+  port: 5000
+  debug: true
